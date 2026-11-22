@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_run": "2026-11-21T13:12:42+00:00",
-    "last_run_new_listings": 6,
+    "last_run": "2026-11-22T13:01:18+00:00",
+    "last_run_new_listings": 7,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
     "last_run_timed_out": false,
@@ -14,9 +14,100 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 402
+    "total_listings": 409
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/przytulne-2-pokoje-37-m-bielany-po-remoncie-kuchni-i-lazienki-blisko-metro-CID3-ID1dm4pN.html?search_reason=search%7Corganic",
+      "title": "Przytulne 2 pokoje, 37 m², Bielany – po remoncie kuchni i łazienki, blisko metro",
+      "price": 570000,
+      "area": 37.0,
+      "location": null,
+      "district": "Bielany",
+      "portal": "Olx.pl",
+      "street": "Ul. Wiśniowa, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/do-sprzedazy-kawalerka-na-ochocie-CID3-ID1cOFFL.html?search_reason=search%7Corganic",
+      "title": "do sprzedaży kawalerka na Ochocie 519 000 zł Warszawa, Ochota - Odświeżono dnia ",
+      "price": 519000,
+      "area": 28.0,
+      "location": null,
+      "district": "Ochota",
+      "portal": "Olx.pl",
+      "street": "Ul. Krucza, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/apartament-mokotow-ursynow-swietna-lokalizacja-warszawa-CID3-ID1doeA3.html?search_reason=search%7Corganic",
+      "title": "Apartament Mokotów-Ursynów | Świetna lokalizacja | Warszawa 690 000 zł Warszawa,",
+      "price": 690000,
+      "area": 34.0,
+      "location": null,
+      "district": "Mokotów",
+      "portal": "Olx.pl",
+      "street": "Ul. Elektoralna, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/przestrzenna-kawalerka-38-60-m2-nowa-praga-CID3-ID1dodIW.html?search_reason=search%7Corganic",
+      "title": "Przestrzenna Kawalerka 38,60 m2 Nowa Praga 656 000 zł Warszawa, Praga-Północ - D",
+      "price": 656000,
+      "area": 38.6,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Wallenberga, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/zarezerwowane-ciche-funkcjonalne-2-pokojowe-mieszkanie-z-widokiem-na-zielen-warszawa-grochow-wiatraczna-ul-zagojska-CID3-ID1cV0UR.html?search_reason=search%7Corganic",
+      "title": "Zarezerwowane! Ciche, funkcjonalne 2-pokojowe mieszkanie z widokiem na zieleń – ",
+      "price": 515000,
+      "area": 34.0,
+      "location": null,
+      "district": "Praga-Południe",
+      "portal": "Olx.pl",
+      "street": "Ul. Mierosławskiego, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/ciche-mieszkanie-na-targowku-blisko-metra-CID3-ID1cChhB.html?search_reason=search%7Corganic",
+      "title": "Ciche mieszkanie na Targówku, blisko metra. 440 000 zł do negocjacji Warszawa, T",
+      "price": 440000,
+      "area": 28.0,
+      "location": null,
+      "district": "Targówek",
+      "portal": "Olx.pl",
+      "street": "Ul. Teodora Toeplitza, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/kawalerka-wola-ul-obozowa-bezposrednio-po-remoncie-CID3-ID1dopkD.html?search_reason=search%7Corganic",
+      "title": "Kawalerka Wola, ul. Obozowa | Bezpośrednio | Po remoncie 485 000 zł do negocjacj",
+      "price": 485000,
+      "area": 37.5,
+      "location": null,
+      "district": "Wola",
+      "portal": "Olx.pl",
+      "street": "Ul. Karola Szajnochy, Warszawa",
+      "first_seen": "2026-11-22T13:01:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/bezposrednio-2-oddzielne-pokoje-kuchnia-stara-ochota-niemcewicza-CID3-ID1dnvGS.html?search_reason=search%7Corganic",
       "title": "Bezpośrednio | 2 oddzielne pokoje + kuchnia | Stara Ochota, Niemcewicza 630 000 ",
