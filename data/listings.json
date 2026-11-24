@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_run": "2026-11-23T15:40:11+00:00",
+    "last_run": "2026-11-24T15:28:48+00:00",
     "last_run_new_listings": 1,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
@@ -14,9 +14,22 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 410
+    "total_listings": 411
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/mieszkanie-dwupokojowe-37m-warszawa-praga-polnoc-sprzedam-bardzo-tanio-CID3-ID1dhb2z.html?search_reason=search%7Corganic",
+      "title": "Mieszkanie dwupokojowe 37m Warszawa Praga Północ sprzedam bardzo tanio 475 000 z",
+      "price": 475000,
+      "area": 37.0,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Maszyńskiego, Warszawa",
+      "first_seen": "2026-11-24T15:28:48+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/mieszkanie-na-sprzedaz-warszawa-bezposrednio-CID3-ID1dpsY1.html?search_reason=search%7Corganic",
       "title": "Mieszkanie na sprzedaż  Warszawa . Bezposrednio 520 000 zł Warszawa, Wola - Dzis",
