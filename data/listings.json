@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_run": "2026-11-25T15:15:25+00:00",
-    "last_run_new_listings": 0,
+    "last_run": "2026-11-26T14:40:16+00:00",
+    "last_run_new_listings": 4,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
     "last_run_timed_out": false,
@@ -14,9 +14,61 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 411
+    "total_listings": 415
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/2-pok-bliski-marysin-wawerski-CID3-ID1cLNvI.html?search_reason=search%7Corganic",
+      "title": "2 pok.,bliski Marysin Wawerski. 550 000 zł do negocjacji Warszawa, Wawer - 24 li",
+      "price": 550000,
+      "area": 38.0,
+      "location": null,
+      "district": "Wawer",
+      "portal": "Olx.pl",
+      "street": "Ul. Bałuckiego, Warszawa",
+      "first_seen": "2026-11-26T14:40:16+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/mieszkanie-39-67-m-2-pokoje-duzy-balkon-klimatyzacja-gotowe-do-zamieszkania-CID3-ID1drf66.html?search_reason=search%7Corganic",
+      "title": "Mieszkanie 39,67 m² | 2 pokoje | Duży balkon | Klimatyzacja| Gotowe do zamieszka",
+      "price": 740000,
+      "area": 39.67,
+      "location": null,
+      "district": "Ursus",
+      "portal": "Olx.pl",
+      "street": "Ul. Bałuckiego, Warszawa",
+      "first_seen": "2026-11-26T14:40:16+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/kawalerka-na-sprzedaz-ul-wilenska-w-warszawie-dwa-miejsca-parkingowe-CID3-ID1bPxWN.html?search_reason=search%7Corganic",
+      "title": "Kawalerka  na sprzedaż ul.Wileńska  w Warszawie, dwa miejsca parkingowe 504 892 ",
+      "price": 504892,
+      "area": 29.5,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Sienna, Warszawa",
+      "first_seen": "2026-11-26T14:40:16+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/mieszkanie-kawalerka-28m2-ul-ostrobramska-83-trzy-wieze-basen-CID3-ID1b8N9q.html?search_reason=search%7Corganic",
+      "title": "Mieszkanie, kawalerka 28m2 Ul. Ostrobramska 83. Trzy wieze, basen. 560 000 zł do",
+      "price": 560000,
+      "area": 28.0,
+      "location": null,
+      "district": "Praga-Południe",
+      "portal": "Olx.pl",
+      "street": "Ul. Karola Szajnochy, Warszawa",
+      "first_seen": "2026-11-26T14:40:16+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/mieszkanie-dwupokojowe-37m-warszawa-praga-polnoc-sprzedam-bardzo-tanio-CID3-ID1dhb2z.html?search_reason=search%7Corganic",
       "title": "Mieszkanie dwupokojowe 37m Warszawa Praga Północ sprzedam bardzo tanio 475 000 z",
