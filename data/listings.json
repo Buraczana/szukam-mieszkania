@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_run": "2026-12-01T23:25:05+00:00",
+    "last_run": "2026-12-03T04:33:07+00:00",
     "last_run_new_listings": 5,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
@@ -14,9 +14,74 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 432
+    "total_listings": 437
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/rembielinska-25-metrowa-kawalerka-z-balkonem-CID3-ID1cWNqH.html?search_reason=search%7Corganic",
+      "title": "Rembielińska-25-metrowa kawalerka z balkonem 417 000 zł do negocjacji Warszawa, ",
+      "price": 417000,
+      "area": 25.0,
+      "location": null,
+      "district": "Targówek",
+      "portal": "Olx.pl",
+      "street": "Ul. Kazimierzowska, Warszawa",
+      "first_seen": "2026-12-03T04:33:07+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/33m2-iip-pokoj-dzienny-sypialnia-oddzielna-kuchnia-piwnica-tylko-u-nas-CID3-ID1dy4HV.html?search_reason=search%7Corganic",
+      "title": "33m2 IIp , pokój dzienny, sypialnia, oddzielna kuchnia , piwnica  ( tylko u nas ",
+      "price": 525000,
+      "area": 33.0,
+      "location": null,
+      "district": "Targówek",
+      "portal": "Olx.pl",
+      "street": "Ul. Różana, Warszawa",
+      "first_seen": "2026-12-03T04:33:07+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/2-pokojowe-mieszkanie-31-m-z-parkingiem-i-ogrodem-wawer-warszawa-CID3-ID1cLQFB.html?search_reason=search%7Corganic",
+      "title": "2-pokojowe mieszkanie 31 m² z parkingiem i ogrodem | Wawer | Warszawa 449 000 zł",
+      "price": 449000,
+      "area": 31.0,
+      "location": null,
+      "district": "Wawer",
+      "portal": "Olx.pl",
+      "street": "Ul. Lewicka, Warszawa",
+      "first_seen": "2026-12-03T04:33:07+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/ciche-2-pokoje-przy-szanajcy-poludniowy-zachod-bonus-2-piwnice-suszarnia-bezposrednio-CID3-ID1ck4Ep.html?search_reason=search%7Corganic",
+      "title": "Ciche 2 pokoje przy Szanajcy | Południowy zachód | BONUS: 2 piwnice + suszarnia!",
+      "price": 699000,
+      "area": 42.0,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Króżańska, Warszawa",
+      "first_seen": "2026-12-03T04:33:07+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/sprzedam-dwupokojowe-z-widna-kuchnia-CID3-ID1dybjb.html?search_reason=search%7Corganic",
+      "title": "Sprzedam dwupokojowe z widną kuchnią 539 000 zł do negocjacji Warszawa, Targówek",
+      "price": 539000,
+      "area": 39.5,
+      "location": null,
+      "district": "Targówek",
+      "portal": "Olx.pl",
+      "street": "Ul. Grodeckiego, Warszawa",
+      "first_seen": "2026-12-03T04:33:07+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/mieszkanie-po-generalnym-remoncie-przy-rondzie-wiatraczna-37-m-balkon-idealne-pod-inwestycje-CID3-ID1bDW4v.html?search_reason=search%7Corganic",
       "title": "Mieszkanie po generalnym remoncie przy Rondzie Wiatraczna – 37 m² | Balkon | Ide",
