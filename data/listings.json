@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_run": "2026-12-03T04:33:07+00:00",
-    "last_run_new_listings": 5,
+    "last_run": "2026-12-04T05:41:52+00:00",
+    "last_run_new_listings": 2,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
     "last_run_timed_out": false,
@@ -14,9 +14,35 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 437
+    "total_listings": 439
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/bezposrednio-2-pokoje-35m2-po-remoncie-rondo-starzynskiego-CID3-ID1dyhCa.html?search_reason=search%7Corganic",
+      "title": "BEZPOŚREDNIO / 2 pokoje/ 35m2 / PO REMONCIE / rondo starzyńskiego 540 000 zł do ",
+      "price": 540000,
+      "area": 35.0,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Wiśniowa, Warszawa",
+      "first_seen": "2026-12-04T05:41:52+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/2-pok-mieszkanie-na-sprzedaz-saska-kepa-CID3-ID1dyMEj.html?search_reason=search%7Corganic",
+      "title": "2 pok mieszkanie na sprzedaż Saska Kępa 739 000 zł Warszawa, Praga-Południe - 03",
+      "price": 739000,
+      "area": 38.0,
+      "location": null,
+      "district": "Praga-Południe",
+      "portal": "Olx.pl",
+      "street": "Ul. Wiśniowa, Warszawa",
+      "first_seen": "2026-12-04T05:41:52+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/rembielinska-25-metrowa-kawalerka-z-balkonem-CID3-ID1cWNqH.html?search_reason=search%7Corganic",
       "title": "Rembielińska-25-metrowa kawalerka z balkonem 417 000 zł do negocjacji Warszawa, ",
