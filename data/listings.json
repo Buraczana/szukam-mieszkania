@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_run": "2026-12-04T05:41:52+00:00",
-    "last_run_new_listings": 2,
+    "last_run": "2026-12-05T13:58:35+00:00",
+    "last_run_new_listings": 7,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
     "last_run_timed_out": false,
@@ -14,9 +14,100 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 439
+    "total_listings": 446
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/warszawska-spoldzielnia-mieszkaniowa-oferuje-do-sprzedazy-lokal-mieszkalny-26-00-m-kw-w-warszawie-na-bielanach-CID3-ID1dzJYd.html?search_reason=search%7Corganic",
+      "title": "Warszawska Spółdzielnia Mieszkaniowa oferuje do sprzedaży lokal mieszkalny 26,00",
+      "price": 430000,
+      "area": 26.0,
+      "location": null,
+      "district": "Bielany",
+      "portal": "Olx.pl",
+      "street": "Ul. Kazimierzowska, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/mieszanie-38-m3-2-pokojowe-metro-wierzbno-mokotow-CID3-ID1dArvC.html?search_reason=search%7Corganic",
+      "title": "Mieszanie 38 m3 2 pokojowe metro Wierzbno , Mokotów 730 000 zł Warszawa, Mokotów",
+      "price": 730000,
+      "area": 38.0,
+      "location": null,
+      "district": "Mokotów",
+      "portal": "Olx.pl",
+      "street": "Ul. Melsztyńska, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/topowa-lokalizacja-2-pokoje-po-generalnym-remoncie-ochota-wum-28-m-CID3-ID1dAptD.html?search_reason=search%7Corganic",
+      "title": "Topowa lokalizacja - 2 pokoje po generalnym remoncie | Ochota | WUM | 28 m² 639 ",
+      "price": 639000,
+      "area": 28.0,
+      "location": null,
+      "district": "Ochota",
+      "portal": "Olx.pl",
+      "street": "Ul. Hoża, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/kawalerka-32m-mokotow-ul-idzikowskiego-CID3-ID1bnejX.html?search_reason=search%7Corganic",
+      "title": "Kawalerka 32m Mokotów ul.Idzikowskiego. 469 000 zł do negocjacji Warszawa, Mokot",
+      "price": 469000,
+      "area": 32.0,
+      "location": null,
+      "district": "Mokotów",
+      "portal": "Olx.pl",
+      "street": "Ul. Mokotowska, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/kawalerka-33-6m2-balkon-parter-petla-nowodwory-CID3-ID1dA7dG.html?search_reason=search%7Corganic",
+      "title": "Kawalerka 33,6m2/Balkon/Parter/Pętla Nowodwory 490 000 zł do negocjacji Warszawa",
+      "price": 490000,
+      "area": 33.6,
+      "location": null,
+      "district": "Białołęka",
+      "portal": "Olx.pl",
+      "street": "Świętej Teresy, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/sprzeda-nowoczesna-kawalerke-o-pow-28m2-ii-pietro-dzielnica-praga-polnoc-CID3-ID1dzzRj.html?search_reason=search%7Corganic",
+      "title": "Sprzeda nowoczesną kawalerkę o pow. 28m2, II piętro, dzielnica Praga Północ 599 ",
+      "price": 599000,
+      "area": 28.0,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Leopolda Lisa-Kuli, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/sprzedam-kawalerke-na-saskiej-kepie-CID3-ID1dkcsB.html?search_reason=search%7Cpromoted",
+      "title": "Sprzedam Kawalerkę na Saskiej Kępie 460 000 zł do negocjacji Warszawa, Praga-Poł",
+      "price": 460000,
+      "area": 28.0,
+      "location": null,
+      "district": "Praga-Południe",
+      "portal": "Olx.pl",
+      "street": "Al. Zjednoczenia, Warszawa",
+      "first_seen": "2026-12-05T13:58:35+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/bezposrednio-2-pokoje-35m2-po-remoncie-rondo-starzynskiego-CID3-ID1dyhCa.html?search_reason=search%7Corganic",
       "title": "BEZPOŚREDNIO / 2 pokoje/ 35m2 / PO REMONCIE / rondo starzyńskiego 540 000 zł do ",
