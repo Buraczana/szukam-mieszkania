@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_run": "2026-12-07T16:36:52+00:00",
-    "last_run_new_listings": 1,
+    "last_run": "2026-12-08T16:10:18+00:00",
+    "last_run_new_listings": 2,
     "last_run_skipped_old": 0,
     "last_run_errors": [],
     "last_run_timed_out": false,
@@ -14,9 +14,35 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 448
+    "total_listings": 450
   },
   "listings": [
+    {
+      "url": "https://www.olx.pl/d/oferta/2-pokojowe-mieszkanie-34-m-loggia-tramwaj-bezposrednio-CID3-ID1dvwnr.html?search_reason=search%7Corganic",
+      "title": "2 - pokojowe mieszkanie 34 m / loggia/ tramwaj / bezpośrednio 506 000 zł do nego",
+      "price": 506000,
+      "area": 33.78,
+      "location": null,
+      "district": "Białołęka",
+      "portal": "Olx.pl",
+      "street": "Ul. Bałuckiego, Warszawa",
+      "first_seen": "2026-12-08T16:10:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/praga-poludnie-goclaw-38-m-balkon-garderoba-oddzielna-kuchnia-piwnica-CID3-ID1dtfRf.html?search_reason=search%7Corganic",
+      "title": "Praga Południe | Gocław | 38 m² | balkon | garderoba | oddzielna kuchnia/piwnica",
+      "price": 707000,
+      "area": 38.0,
+      "location": null,
+      "district": "Praga-Południe",
+      "portal": "Olx.pl",
+      "street": "Ul. Edwarda Wende, Warszawa",
+      "first_seen": "2026-12-08T16:10:18+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.olx.pl/d/oferta/32-9m2-iip-pokoj-dzienny-sypialnia-oddzielna-kuchnia-piwnica-tylko-u-nas-CID3-ID1dy4HV.html?search_reason=search%7Corganic",
       "title": "32,9m2 IIp , pokój dzienny, sypialnia, oddzielna kuchnia , piwnica  ( tylko u na",
