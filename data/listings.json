@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_run": "2026-12-25T11:54:34+00:00",
-    "last_run_new_listings": 2,
-    "last_run_skipped_old": 112,
+    "last_run": "2026-12-26T11:24:42+00:00",
+    "last_run_new_listings": 8,
+    "last_run_skipped_old": 114,
     "last_run_errors": [],
     "last_run_timed_out": false,
     "facebook_manual_search_url": "https://www.facebook.com/marketplace/warszawa/search?query=mieszkanie%20sprzeda%C5%BC&sortBy=creation_time_descend",
@@ -14,9 +14,113 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 887
+    "total_listings": 895
   },
   "listings": [
+    {
+      "url": "https://www.otodom.pl/pl/oferta/stegny-komfortowe-mieszkanie-w-swietnej-lokalizacji-ID4EwKy",
+      "title": "Stegny | Komfortowe mieszkanie w świetnej lokalizacji 549 000 zł Warszawa, Mokot",
+      "price": 549000,
+      "area": 42.0,
+      "location": null,
+      "district": "Mokotów",
+      "portal": "Olx.pl",
+      "street": "Ul. Bałuckiego, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/warszawa-wola-38m2-przy-metrze-CID3-ID1bR0QM.html?search_reason=search%7Corganic",
+      "title": "Warszawa Wola 38m2 przy metrze 690 000 zł do negocjacji Warszawa, Wola - 24 grud",
+      "price": 690000,
+      "area": 38.0,
+      "location": null,
+      "district": "Wola",
+      "portal": "Olx.pl",
+      "street": "Ul. Bałuckiego, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/rezerwacja-2-pokoje-z-balkonem-do-wprowadzenia-ID4EfOj",
+      "title": "-REZERWACJA -2 pokoje z balkonem, do wprowadzenia 650 000 zł Warszawa, Wilanów -",
+      "price": 650000,
+      "area": 36.7,
+      "location": null,
+      "district": "Wilanów",
+      "portal": "Olx.pl",
+      "street": "Ul. Różana, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/male-metry-wielki-charakter-2-pokoje-balkon-plac-hallera-ID4EwFq",
+      "title": "Małe metry, wielki charakter | 2 pokoje | balkon | Plac Hallera 699 000 zł Warsz",
+      "price": 699000,
+      "area": 29.0,
+      "location": null,
+      "district": "Praga-Północ",
+      "portal": "Olx.pl",
+      "street": "Ul. Różana, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/ciche-jasne-mieszkanie-2-pokojowe-na-dolnym-mokotowie-CID3-ID1dQjNv.html?search_reason=search%7Corganic",
+      "title": "Ciche, jasne mieszkanie 2-pokojowe na Dolnym Mokotowie 655 000 zł do negocjacji ",
+      "price": 655000,
+      "area": 36.7,
+      "location": null,
+      "district": "Mokotów",
+      "portal": "Olx.pl",
+      "street": "Ul. Narbutta, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/bezposrednio-sprzedam-mieszkanie-29m2-warszawa-praga-poludnie-CID3-ID1dQjC1.html?search_reason=search%7Corganic",
+      "title": "Bezpośrednio sprzedam mieszkanie 29m2 Warszawa Praga Południe 465 000 zł do nego",
+      "price": 465000,
+      "area": 29.0,
+      "location": null,
+      "district": "Praga-Południe",
+      "portal": "Olx.pl",
+      "street": "Ul. Tenisowa, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/kawalerka-ochota-inwestycyjna-23-vat-bezposrednio-CID3-ID15AD9P.html?search_reason=search%7Corganic",
+      "title": "Kawalerka Ochota, inwestycyjna (23% VAT) - bezpośrednio 600 000 zł Warszawa, Och",
+      "price": 600000,
+      "area": 31.64,
+      "location": null,
+      "district": "Ochota",
+      "portal": "Olx.pl",
+      "street": "Ul. Tenisowa, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/ciche-jasne-mieszkanie-2-pokojowe-na-dolnym-mokotowie-CID3-ID1dQjNv.html?search_reason=search%7Cpromoted",
+      "title": "Ciche, jasne mieszkanie 2-pokojowe na Dolnym Mokotowie 655 000 zł do negocjacji ",
+      "price": 655000,
+      "area": 36.7,
+      "location": null,
+      "district": "Mokotów",
+      "portal": "Olx.pl",
+      "street": "Ul. Ciepła, Warszawa",
+      "first_seen": "2026-12-26T11:24:42+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.otodom.pl/pl/oferta/warszawa-wola-3-pokoje-po-remoncie-41-m-bez-prowizji-ID4EwxX",
       "title": "Warszawa Wola – 3 pokoje po remoncie, 41 m², bez prowizji 745 900 zł Warszawa, W",
