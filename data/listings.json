@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_run": "2026-12-26T11:24:42+00:00",
-    "last_run_new_listings": 8,
-    "last_run_skipped_old": 114,
+    "last_run": "2026-12-27T11:33:29+00:00",
+    "last_run_new_listings": 7,
+    "last_run_skipped_old": 110,
     "last_run_errors": [],
     "last_run_timed_out": false,
     "facebook_manual_search_url": "https://www.facebook.com/marketplace/warszawa/search?query=mieszkanie%20sprzeda%C5%BC&sortBy=creation_time_descend",
@@ -14,9 +14,100 @@
       "area_max_m2": 42,
       "market": "wtorny (secondary market only)"
     },
-    "total_listings": 895
+    "total_listings": 902
   },
   "listings": [
+    {
+      "url": "https://www.otodom.pl/pl/oferta/2-pokoje-na-brodnie-ID4EwOM",
+      "title": "2 pokoje na Bródnie 565 000 zł Warszawa, Targówek - 26 grudnia 2026 39 m² - 1448",
+      "price": 565000,
+      "area": 39.0,
+      "location": null,
+      "district": "Targówek",
+      "portal": "Olx.pl",
+      "street": "Ul. Bałuckiego, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/3-pokoje-po-remoncie-pelna-wlasnosc-uregulowane-grunty-metro-CID3-ID1dxtjm.html?search_reason=search%7Corganic",
+      "title": "3 pokoje | Po remoncie | Pełna własność, uregulowane grunty | Metro 640 000 zł d",
+      "price": 640000,
+      "area": 41.5,
+      "location": null,
+      "district": "Targówek",
+      "portal": "Olx.pl",
+      "street": "Ul. Kazimierzowska, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/bezposrednio-2-pokoje-balkon-klimatyzacja-pelne-wyposazenie-klobucka-CID3-ID1dQSjY.html?search_reason=search%7Corganic",
+      "title": "Bezpośrednio | 2 pokoje | Balkon | Klimatyzacja | Pełne wyposażenie | Kłobucka 7",
+      "price": 740000,
+      "area": 31.7,
+      "location": null,
+      "district": "Ursynów",
+      "portal": "Olx.pl",
+      "street": "Ul. Różana, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/mieszkanie-2-pokojowe-pod-klucz-wyjatkowy-widok-warszawa-bielany-ID4EwT7",
+      "title": "Mieszkanie 2 pokojowe | Pod Klucz | Wyjątkowy Widok | Warszawa Bielany 679 700 z",
+      "price": 679700,
+      "area": 34.0,
+      "location": null,
+      "district": "Bielany",
+      "portal": "Olx.pl",
+      "street": "Ul. Różana, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.olx.pl/d/oferta/mieszkanie-31m2-ursynow-CID3-ID1dRbBd.html?search_reason=search%7Corganic",
+      "title": "Mieszkanie 31m2, Ursynów 550 000 zł Warszawa, Ursynów - Dzisiaj o 10:14 31 m² - ",
+      "price": 550000,
+      "area": 31.0,
+      "location": null,
+      "district": "Ursynów",
+      "portal": "Olx.pl",
+      "street": "Ul. Melsztyńska, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/kawalerka-z-ogrodkiem-na-wlochach-ID4DANN",
+      "title": "Kawalerka z ogródkiem na Włochach! 580 881 zł Warszawa, Włochy - 23 grudnia 2026",
+      "price": 580881,
+      "area": 29.19,
+      "location": null,
+      "district": "Włochy",
+      "portal": "Olx.pl",
+      "street": "Ul. Wilcza, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
+    {
+      "url": "https://www.otodom.pl/pl/oferta/bezposrednio-31-7-m-wydzielona-sypialnia-pelne-wyposazenie-ID4EwS2",
+      "title": "Bezpośrednio | 31,7 m² | Wydzielona sypialnia | Pełne wyposażenie 740 000 zł War",
+      "price": 740000,
+      "area": 31.7,
+      "location": null,
+      "district": "Ursynów",
+      "portal": "Olx.pl",
+      "street": "Ul. Flory, Warszawa",
+      "first_seen": "2026-12-27T11:33:29+00:00",
+      "read": false,
+      "needs_review": false
+    },
     {
       "url": "https://www.otodom.pl/pl/oferta/stegny-komfortowe-mieszkanie-w-swietnej-lokalizacji-ID4EwKy",
       "title": "Stegny | Komfortowe mieszkanie w świetnej lokalizacji 549 000 zł Warszawa, Mokot",
